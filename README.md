@@ -40,9 +40,15 @@ Understanding the difference between hashing and encryption is fundamental to pa
 
 ## 📸 Lab Proof & Screenshots
 
-- **Flag Captured:** Photo1.jpg
-- **Johnny GUI Audit:** Photo2.jpg
-- **Networkwalks Password Cracker:** Photo3.png
+### 1. Flag Captured
+![Flag Captured](Photo1.jpg)
+
+### 2. Johnny GUI Audit
+![Johnny GUI Audit](Photo2.jpg)
+
+### 3. Networkwalks Password Cracker
+![Networkwalks Password Cracker](Photo3.png)
+
 
 ---
 
