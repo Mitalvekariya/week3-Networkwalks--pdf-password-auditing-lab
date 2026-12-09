@@ -42,7 +42,7 @@ Understanding the difference between hashing and encryption is fundamental to pa
 
 - **Flag Captured:** `flag-captured.png`
 - **Johnny GUI Audit:** `johnny-result.png`
-- **Networkwalks Password Cracker:** `nw-cracker-result.png`
+- **Networkwalks Password Cracker:** `Screenshot_20261209_124331_Gallery`
 
 ---
 
